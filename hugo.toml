@@ -1,0 +1,124 @@
+baseURL = "https://0xanubian.github.io/"
+# [en, zh-cn, fr, ...] determines default content language
+defaultContentLanguage = "en"
+timeZone = "Asia/Kolkata"
+# language code
+locale = "en"
+title = "Anubian's Planet"
+description = "My personal blog site where I share my learnings and writeups of CTF challenges I like"
+
+# Change the default theme to be use when building the site with Hugo
+theme = "DoIt"
+
+[home]
+  rss = 10
+  profile.enable = true
+  posts.enable = true
+  clickableSummary = true
+  showTags = false
+  showCategories = false
+
+[params]
+  # DoIt theme version
+  version = "0.2.X"
+
+  [params.app]
+  title = "Anubian's Planet"
+
+  [params.header]
+  favicon = "/favicon.ico"
+
+  [params.seo]
+  image = "/images/avatar.png"
+  thumbnailUrl = "/images/avatar.png"
+
+  [params.home]
+  clickableSummary = true
+
+  [params.home.posts]
+  enable = true
+  paginate = 6
+  readMore = false
+ 
+  [params.page]
+  linkFull = true
+  keepStatic = false
+  showCategories = true
+
+  [params.page.toc]
+  enable = true
+  keepStatic = false
+  auto = true
+
+  [params.page.code]
+  copy = true
+  wrap = false
+  header = true
+  fold = false
+  maxShownLines = 1000
+  
+  [params.home.profile]
+  enable = true
+  avatarURL = "/images/avatar.jpeg"
+  title = "Anubian's Planet"
+  subtitle = "Exploit Development • CTF Player • Embedded Systems • Reverse Engineering • Systems Programming"
+  social = true
+
+  [params.social]
+  GitHub = "0xanubian"
+  Linkedin = "kr-anshuman"
+  Twitter = "0xanubian"
+
+  [params.author]
+  name = "Anubian"
+  link = "https://github.com/0xanubian"
+
+[toc]
+  enable = true
+  auto = true
+
+[menu]
+  [[menu.main]]
+  identifier = "Home"
+  pre = ""
+  post = ""
+  name = "Home"
+  url = "/"
+  title = ""
+  weight = 1
+  
+  [[menu.main]]
+    identifier = "posts"
+    # you can add extra information before the name (HTML format is supported), such as icons
+    pre = ""
+    # you can add extra information after the name (HTML format is supported), such as icons
+    post = ""
+    name = "Posts"
+    url = "/posts/"
+    # title will be shown when you hover on this menu link
+    title = ""
+    weight = 2
+  [[menu.main]]
+    identifier = "about me"
+    pre = ""
+    post = ""
+    name = "About me"
+    url = "/about/"
+    title = ""
+    weight = 4
+  [[menu.main]]
+    identifier = "categories"
+    pre = ""
+    post = ""
+    name = "Categories"
+    url = "/categories/"
+    title = ""
+    weight = 3
+
+# Markup related configuration in Hugo
+[markup]
+  # Syntax Highlighting (https://gohugo.io/content-management/syntax-highlighting)
+  [markup.highlight]
+    # false is a necessary configuration (https://github.com/dillonzq/LoveIt/issues/158)
+    noClasses = false
+    guessSyntax = true
